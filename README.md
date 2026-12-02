@@ -137,17 +137,17 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ### [Dart](https://app.codecrafters.io/tracks/dart)
 | Challenge      | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:---------------|:-----------------|:---------------|:------------------------|
-| Redis: ✅       | v3.14            | 2026-11-17     | v3.11                   |
-| HTTP server: ✅ | v3.14            | 2026-11-17     | v3.4                    |
-| Shell: ✅       | v3.14            | 2026-11-17     | v3.11                   |
-| Interpreter: ❌ | v3.14            | 2026-11-17     | -                       |
-| Git: ❌         | v3.14            | 2026-11-17     | -                       |
-| Sqlite: ❌      | v3.14            | 2026-11-17     | -                       |
-| DNS server: ❌  | v3.14            | 2026-11-17     | -                       |
-| Bittorrent: ❌  | v3.14            | 2026-11-17     | -                       |
-| Grep: ❌        | v3.14            | 2026-11-17     | -                       |
-| Kafka: ❌       | v3.14            | 2026-11-17     | -                       |
-| Claude Code: ❌ | v3.14            | 2026-11-17     | -                       |
+| Redis: ✅       | v3.14            | 2026-12-01     | v3.11                   |
+| HTTP server: ✅ | v3.14            | 2026-12-01     | v3.4                    |
+| Shell: ✅       | v3.14            | 2026-12-01     | v3.11                   |
+| Interpreter: ❌ | v3.14            | 2026-12-01     | -                       |
+| Git: ❌         | v3.14            | 2026-12-01     | -                       |
+| Sqlite: ❌      | v3.14            | 2026-12-01     | -                       |
+| DNS server: ❌  | v3.14            | 2026-12-01     | -                       |
+| Bittorrent: ❌  | v3.14            | 2026-12-01     | -                       |
+| Grep: ❌        | v3.14            | 2026-12-01     | -                       |
+| Kafka: ❌       | v3.14            | 2026-12-01     | -                       |
+| Claude Code: ❌ | v3.14            | 2026-12-01     | -                       |
 
 ### [C#](https://app.codecrafters.io/tracks/dotnet)
 | Challenge       | Latest Release   | Release Date   | CodeCrafter's Version   |
@@ -287,17 +287,17 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ### [Odin](https://app.codecrafters.io/tracks/odin)
 | Challenge      | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:---------------|:-----------------|:---------------|:------------------------|
-| Redis: ✅       | v2026.4          | 2026-04-03     | v2026.4                 |
-| Interpreter: ✅ | v2026.4          | 2026-04-03     | v2026.4                 |
-| HTTP server: ✅ | v2026.4          | 2026-04-03     | v2026.4                 |
-| Grep: ✅        | v2026.4          | 2026-04-03     | v2026.4                 |
-| Shell: ✅       | v2026.4          | 2026-04-03     | v2026.4                 |
-| Git: ❌         | v2026.4          | 2026-04-03     | -                       |
-| Sqlite: ❌      | v2026.4          | 2026-04-03     | -                       |
-| DNS server: ❌  | v2026.4          | 2026-04-03     | -                       |
-| Bittorrent: ❌  | v2026.4          | 2026-04-03     | -                       |
-| Kafka: ❌       | v2026.4          | 2026-04-03     | -                       |
-| Claude Code: ❌ | v2026.4          | 2026-04-03     | -                       |
+| Redis: ✅       | v2026.12         | 2026-12-01     | v2026.4                 |
+| Interpreter: ✅ | v2026.12         | 2026-12-01     | v2026.4                 |
+| HTTP server: ✅ | v2026.12         | 2026-12-01     | v2026.4                 |
+| Grep: ✅        | v2026.12         | 2026-12-01     | v2026.4                 |
+| Shell: ✅       | v2026.12         | 2026-12-01     | v2026.4                 |
+| Git: ❌         | v2026.12         | 2026-12-01     | -                       |
+| Sqlite: ❌      | v2026.12         | 2026-12-01     | -                       |
+| DNS server: ❌  | v2026.12         | 2026-12-01     | -                       |
+| Bittorrent: ❌  | v2026.12         | 2026-12-01     | -                       |
+| Kafka: ❌       | v2026.12         | 2026-12-01     | -                       |
+| Claude Code: ❌ | v2026.12         | 2026-12-01     | -                       |
 
 ### [PHP](https://app.codecrafters.io/tracks/php)
 | Challenge      | Latest Release   | Release Date   | CodeCrafter's Version   |

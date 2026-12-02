@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T00:35:26+00:00",
+  "generated_at": "2026-12-02T00:47:02+00:00",
   "languages": {
     "ada": {
       "latest": "2.1",
@@ -27,7 +27,7 @@
     },
     "dart": {
       "latest": "3.14",
-      "released_at": "2026-11-17"
+      "released_at": "2026-12-01"
     },
     "dotnet": {
       "latest": "11.0",
@@ -70,8 +70,8 @@
       "released_at": "2026-10-23"
     },
     "odin": {
-      "latest": "2026.4",
-      "released_at": "2026-04-03"
+      "latest": "2026.12",
+      "released_at": "2026-12-01"
     },
     "php": {
       "latest": "8.6",
@@ -635,8 +635,8 @@
       "course": "build-your-own-grep",
       "buildpack": "odin",
       "current": "2026.4",
-      "latest": "2026.4",
-      "released_at": "2026-04-03",
+      "latest": "2026.12",
+      "released_at": "2026-12-01",
       "status": "UP_TO_DATE"
     },
     {
@@ -716,7 +716,7 @@
       "buildpack": "dart",
       "current": "3.4",
       "latest": "3.14",
-      "released_at": "2026-11-17",
+      "released_at": "2026-12-01",
       "status": "UP_TO_DATE"
     },
     {
@@ -795,8 +795,8 @@
       "course": "build-your-own-http-server",
       "buildpack": "odin",
       "current": "2026.4",
-      "latest": "2026.4",
-      "released_at": "2026-04-03",
+      "latest": "2026.12",
+      "released_at": "2026-12-01",
       "status": "UP_TO_DATE"
     },
     {
@@ -955,8 +955,8 @@
       "course": "build-your-own-interpreter",
       "buildpack": "odin",
       "current": "2026.4",
-      "latest": "2026.4",
-      "released_at": "2026-04-03",
+      "latest": "2026.12",
+      "released_at": "2026-12-01",
       "status": "UP_TO_DATE"
     },
     {
@@ -1172,7 +1172,7 @@
       "buildpack": "dart",
       "current": "3.11",
       "latest": "3.14",
-      "released_at": "2026-11-17",
+      "released_at": "2026-12-01",
       "status": "UP_TO_DATE"
     },
     {
@@ -1251,8 +1251,8 @@
       "course": "build-your-own-redis",
       "buildpack": "odin",
       "current": "2026.4",
-      "latest": "2026.4",
-      "released_at": "2026-04-03",
+      "latest": "2026.12",
+      "released_at": "2026-12-01",
       "status": "UP_TO_DATE"
     },
     {
@@ -1348,7 +1348,7 @@
       "buildpack": "dart",
       "current": "3.11",
       "latest": "3.14",
-      "released_at": "2026-11-17",
+      "released_at": "2026-12-01",
       "status": "UP_TO_DATE"
     },
     {
@@ -1427,8 +1427,8 @@
       "course": "build-your-own-shell",
       "buildpack": "odin",
       "current": "2026.4",
-      "latest": "2026.4",
-      "released_at": "2026-04-03",
+      "latest": "2026.12",
+      "released_at": "2026-12-01",
       "status": "UP_TO_DATE"
     },
     {
