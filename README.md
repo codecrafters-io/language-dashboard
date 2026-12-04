@@ -300,19 +300,19 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 | Claude Code: ❌ | v2026.12         | 2026-12-01     | -                       |
 
 ### [PHP](https://app.codecrafters.io/tracks/php)
-| Challenge      | Latest Release   | Release Date   | CodeCrafter's Version   |
-|:---------------|:-----------------|:---------------|:------------------------|
-| Redis: ✅       | v8.6             | 2026-11-19     | v8.5                    |
-| Interpreter: ✅ | v8.6             | 2026-11-19     | v8.5                    |
-| Git: ✅         | v8.6             | 2026-11-19     | v8.5                    |
-| Sqlite: ✅      | v8.6             | 2026-11-19     | v8.5                    |
-| DNS server: ✅  | v8.6             | 2026-11-19     | v8.5                    |
-| HTTP server: ✅ | v8.6             | 2026-11-19     | v8.5                    |
-| Grep: ✅        | v8.6             | 2026-11-19     | v8.5                    |
-| Shell: ✅       | v8.6             | 2026-11-19     | v8.5                    |
-| Bittorrent: ❌  | v8.6             | 2026-11-19     | -                       |
-| Kafka: ❌       | v8.6             | 2026-11-19     | -                       |
-| Claude Code: ❌ | v8.6             | 2026-11-19     | -                       |
+| Challenge       | Latest Release   | Release Date   | CodeCrafter's Version   |
+|:----------------|:-----------------|:---------------|:------------------------|
+| Redis: ⚠️       | v8.6             | 2026-11-19     | v8.5                    |
+| Interpreter: ⚠️ | v8.6             | 2026-11-19     | v8.5                    |
+| Git: ⚠️         | v8.6             | 2026-11-19     | v8.5                    |
+| Sqlite: ⚠️      | v8.6             | 2026-11-19     | v8.5                    |
+| DNS server: ⚠️  | v8.6             | 2026-11-19     | v8.5                    |
+| HTTP server: ⚠️ | v8.6             | 2026-11-19     | v8.5                    |
+| Grep: ⚠️        | v8.6             | 2026-11-19     | v8.5                    |
+| Shell: ⚠️       | v8.6             | 2026-11-19     | v8.5                    |
+| Bittorrent: ❌   | v8.6             | 2026-11-19     | -                       |
+| Kafka: ❌        | v8.6             | 2026-11-19     | -                       |
+| Claude Code: ❌  | v8.6             | 2026-11-19     | -                       |
 
 ### [Ruby](https://app.codecrafters.io/tracks/ruby)
 | Challenge      | Latest Release   | Release Date   | CodeCrafter's Version   |
@@ -360,19 +360,19 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 | Claude Code: ❌ | v6.4             | 2026-11-20     | -                       |
 
 ### [Typescript](https://app.codecrafters.io/tracks/bun)
-| Challenge      | Latest Release   | Release Date   | CodeCrafter's Version   |
-|:---------------|:-----------------|:---------------|:------------------------|
-| Redis: ✅       | v1.4             | 2026-11-19     | v1.3                    |
-| Interpreter: ✅ | v1.4             | 2026-11-19     | v1.3                    |
-| Git: ✅         | v1.4             | 2026-11-19     | v1.3                    |
-| Sqlite: ✅      | v1.4             | 2026-11-19     | v1.3                    |
-| DNS server: ✅  | v1.4             | 2026-11-19     | v1.3                    |
-| HTTP server: ✅ | v1.4             | 2026-11-19     | v1.3                    |
-| Bittorrent: ✅  | v1.4             | 2026-11-19     | v1.3                    |
-| Grep: ✅        | v1.4             | 2026-11-19     | v1.3                    |
-| Shell: ✅       | v1.4             | 2026-11-19     | v1.3                    |
-| Kafka: ✅       | v1.4             | 2026-11-19     | v1.3                    |
-| Claude Code: ✅ | v1.4             | 2026-11-19     | v1.3                    |
+| Challenge       | Latest Release   | Release Date   | CodeCrafter's Version   |
+|:----------------|:-----------------|:---------------|:------------------------|
+| Redis: ⚠️       | v1.4             | 2026-11-19     | v1.3                    |
+| Interpreter: ⚠️ | v1.4             | 2026-11-19     | v1.3                    |
+| Git: ⚠️         | v1.4             | 2026-11-19     | v1.3                    |
+| Sqlite: ⚠️      | v1.4             | 2026-11-19     | v1.3                    |
+| DNS server: ⚠️  | v1.4             | 2026-11-19     | v1.3                    |
+| HTTP server: ⚠️ | v1.4             | 2026-11-19     | v1.3                    |
+| Bittorrent: ⚠️  | v1.4             | 2026-11-19     | v1.3                    |
+| Grep: ⚠️        | v1.4             | 2026-11-19     | v1.3                    |
+| Shell: ⚠️       | v1.4             | 2026-11-19     | v1.3                    |
+| Kafka: ⚠️       | v1.4             | 2026-11-19     | v1.3                    |
+| Claude Code: ⚠️ | v1.4             | 2026-11-19     | v1.3                    |
 
 ### [Zig](https://app.codecrafters.io/tracks/zig)
 | Challenge      | Latest Release   | Release Date   | CodeCrafter's Version   |
