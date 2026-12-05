@@ -345,19 +345,19 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 | Claude Code: ❌  | v3.10            | 2026-10-12     | -                       |
 
 ### [Swift](https://app.codecrafters.io/tracks/swift)
-| Challenge      | Latest Release   | Release Date   | CodeCrafter's Version   |
-|:---------------|:-----------------|:---------------|:------------------------|
-| Redis: ✅       | v6.4             | 2026-11-20     | v6.3                    |
-| Interpreter: ✅ | v6.4             | 2026-11-20     | v6.0                    |
-| Sqlite: ✅      | v6.4             | 2026-11-20     | v5.7                    |
-| Git: ❌         | v6.4             | 2026-11-20     | -                       |
-| DNS server: ❌  | v6.4             | 2026-11-20     | -                       |
-| HTTP server: ❌ | v6.4             | 2026-11-20     | -                       |
-| Bittorrent: ❌  | v6.4             | 2026-11-20     | -                       |
-| Grep: ❌        | v6.4             | 2026-11-20     | -                       |
-| Shell: ❌       | v6.4             | 2026-11-20     | -                       |
-| Kafka: ❌       | v6.4             | 2026-11-20     | -                       |
-| Claude Code: ❌ | v6.4             | 2026-11-20     | -                       |
+| Challenge       | Latest Release   | Release Date   | CodeCrafter's Version   |
+|:----------------|:-----------------|:---------------|:------------------------|
+| Redis: ⚠️       | v6.4             | 2026-11-20     | v6.3                    |
+| Interpreter: ⚠️ | v6.4             | 2026-11-20     | v6.0                    |
+| Sqlite: ⚠️      | v6.4             | 2026-11-20     | v5.7                    |
+| Git: ❌          | v6.4             | 2026-11-20     | -                       |
+| DNS server: ❌   | v6.4             | 2026-11-20     | -                       |
+| HTTP server: ❌  | v6.4             | 2026-11-20     | -                       |
+| Bittorrent: ❌   | v6.4             | 2026-11-20     | -                       |
+| Grep: ❌         | v6.4             | 2026-11-20     | -                       |
+| Shell: ❌        | v6.4             | 2026-11-20     | -                       |
+| Kafka: ❌        | v6.4             | 2026-11-20     | -                       |
+| Claude Code: ❌  | v6.4             | 2026-11-20     | -                       |
 
 ### [Typescript](https://app.codecrafters.io/tracks/bun)
 | Challenge       | Latest Release   | Release Date   | CodeCrafter's Version   |

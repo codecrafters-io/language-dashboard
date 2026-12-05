@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:00:40+00:00",
+  "generated_at": "2026-12-05T00:36:13+00:00",
   "languages": {
     "ada": {
       "latest": "2.1",
@@ -1005,7 +1005,7 @@
       "current": "6.0",
       "latest": "6.4",
       "released_at": "2026-11-20",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-interpreter",
@@ -1301,7 +1301,7 @@
       "current": "6.3",
       "latest": "6.4",
       "released_at": "2026-11-20",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-redis",
@@ -1605,7 +1605,7 @@
       "current": "5.7",
       "latest": "6.4",
       "released_at": "2026-11-20",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-sqlite",
