@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:36:13+00:00",
+  "generated_at": "2026-12-06T00:38:28+00:00",
   "languages": {
     "ada": {
       "latest": "2.1",
@@ -54,8 +54,8 @@
       "released_at": "2026-09-15"
     },
     "kotlin": {
-      "latest": "2.4",
-      "released_at": "2026-06-03"
+      "latest": "2.5",
+      "released_at": "2026-12-02"
     },
     "nim": {
       "latest": "2.4",
@@ -171,9 +171,9 @@
       "course": "build-your-own-bittorrent",
       "buildpack": "kotlin",
       "current": "2.3",
-      "latest": "2.4",
-      "released_at": "2026-06-03",
-      "status": "OUTDATED"
+      "latest": "2.5",
+      "released_at": "2026-12-02",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-bittorrent",
@@ -363,9 +363,9 @@
       "course": "build-your-own-dns-server",
       "buildpack": "kotlin",
       "current": "2.3",
-      "latest": "2.4",
-      "released_at": "2026-06-03",
-      "status": "OUTDATED"
+      "latest": "2.5",
+      "released_at": "2026-12-02",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-dns-server",
@@ -491,9 +491,9 @@
       "course": "build-your-own-git",
       "buildpack": "kotlin",
       "current": "2.3",
-      "latest": "2.4",
-      "released_at": "2026-06-03",
-      "status": "OUTDATED"
+      "latest": "2.5",
+      "released_at": "2026-12-02",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-git",
@@ -619,9 +619,9 @@
       "course": "build-your-own-grep",
       "buildpack": "kotlin",
       "current": "2.3",
-      "latest": "2.4",
-      "released_at": "2026-06-03",
-      "status": "OUTDATED"
+      "latest": "2.5",
+      "released_at": "2026-12-02",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-grep",
@@ -771,9 +771,9 @@
       "course": "build-your-own-http-server",
       "buildpack": "kotlin",
       "current": "2.3",
-      "latest": "2.4",
-      "released_at": "2026-06-03",
-      "status": "OUTDATED"
+      "latest": "2.5",
+      "released_at": "2026-12-02",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-http-server",
@@ -931,9 +931,9 @@
       "course": "build-your-own-interpreter",
       "buildpack": "kotlin",
       "current": "2.3",
-      "latest": "2.4",
-      "released_at": "2026-06-03",
-      "status": "OUTDATED"
+      "latest": "2.5",
+      "released_at": "2026-12-02",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-interpreter",
@@ -1083,9 +1083,9 @@
       "course": "build-your-own-kafka",
       "buildpack": "kotlin",
       "current": "2.3",
-      "latest": "2.4",
-      "released_at": "2026-06-03",
-      "status": "OUTDATED"
+      "latest": "2.5",
+      "released_at": "2026-12-02",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-kafka",
@@ -1227,9 +1227,9 @@
       "course": "build-your-own-redis",
       "buildpack": "kotlin",
       "current": "2.3",
-      "latest": "2.4",
-      "released_at": "2026-06-03",
-      "status": "OUTDATED"
+      "latest": "2.5",
+      "released_at": "2026-12-02",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-redis",
@@ -1403,9 +1403,9 @@
       "course": "build-your-own-shell",
       "buildpack": "kotlin",
       "current": "2.3",
-      "latest": "2.4",
-      "released_at": "2026-06-03",
-      "status": "OUTDATED"
+      "latest": "2.5",
+      "released_at": "2026-12-02",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-shell",
@@ -1555,9 +1555,9 @@
       "course": "build-your-own-sqlite",
       "buildpack": "kotlin",
       "current": "2.3",
-      "latest": "2.4",
-      "released_at": "2026-06-03",
-      "status": "OUTDATED"
+      "latest": "2.5",
+      "released_at": "2026-12-02",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-sqlite",
