@@ -137,17 +137,17 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ### [Dart](https://app.codecrafters.io/tracks/dart)
 | Challenge      | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:---------------|:-----------------|:---------------|:------------------------|
-| Redis: ✅       | v3.14            | 2026-12-01     | v3.11                   |
-| HTTP server: ✅ | v3.14            | 2026-12-01     | v3.4                    |
-| Shell: ✅       | v3.14            | 2026-12-01     | v3.11                   |
-| Interpreter: ❌ | v3.14            | 2026-12-01     | -                       |
-| Git: ❌         | v3.14            | 2026-12-01     | -                       |
-| Sqlite: ❌      | v3.14            | 2026-12-01     | -                       |
-| DNS server: ❌  | v3.14            | 2026-12-01     | -                       |
-| Bittorrent: ❌  | v3.14            | 2026-12-01     | -                       |
-| Grep: ❌        | v3.14            | 2026-12-01     | -                       |
-| Kafka: ❌       | v3.14            | 2026-12-01     | -                       |
-| Claude Code: ❌ | v3.14            | 2026-12-01     | -                       |
+| Redis: ✅       | v3.14            | 2026-12-08     | v3.11                   |
+| HTTP server: ✅ | v3.14            | 2026-12-08     | v3.4                    |
+| Shell: ✅       | v3.14            | 2026-12-08     | v3.11                   |
+| Interpreter: ❌ | v3.14            | 2026-12-08     | -                       |
+| Git: ❌         | v3.14            | 2026-12-08     | -                       |
+| Sqlite: ❌      | v3.14            | 2026-12-08     | -                       |
+| DNS server: ❌  | v3.14            | 2026-12-08     | -                       |
+| Bittorrent: ❌  | v3.14            | 2026-12-08     | -                       |
+| Grep: ❌        | v3.14            | 2026-12-08     | -                       |
+| Kafka: ❌       | v3.14            | 2026-12-08     | -                       |
+| Claude Code: ❌ | v3.14            | 2026-12-08     | -                       |
 
 ### [C#](https://app.codecrafters.io/tracks/dotnet)
 | Challenge       | Latest Release   | Release Date   | CodeCrafter's Version   |

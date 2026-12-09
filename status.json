@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:38:28+00:00",
+  "generated_at": "2026-12-09T00:36:03+00:00",
   "languages": {
     "ada": {
       "latest": "2.1",
@@ -27,7 +27,7 @@
     },
     "dart": {
       "latest": "3.14",
-      "released_at": "2026-12-01"
+      "released_at": "2026-12-08"
     },
     "dotnet": {
       "latest": "11.0",
@@ -716,7 +716,7 @@
       "buildpack": "dart",
       "current": "3.4",
       "latest": "3.14",
-      "released_at": "2026-12-01",
+      "released_at": "2026-12-08",
       "status": "UP_TO_DATE"
     },
     {
@@ -1172,7 +1172,7 @@
       "buildpack": "dart",
       "current": "3.11",
       "latest": "3.14",
-      "released_at": "2026-12-01",
+      "released_at": "2026-12-08",
       "status": "UP_TO_DATE"
     },
     {
@@ -1348,7 +1348,7 @@
       "buildpack": "dart",
       "current": "3.11",
       "latest": "3.14",
-      "released_at": "2026-12-01",
+      "released_at": "2026-12-08",
       "status": "UP_TO_DATE"
     },
     {
