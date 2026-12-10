@@ -24,6 +24,9 @@ class Challenge(Enum):
     SHELL = "build-your-own-shell"
     KAFKA = "build-your-own-kafka"
     CLAUDE_CODE = "build-your-own-claude-code"
+    FIREWALL = "build-your-own-firewall"
+    TOKENIZER = "build-your-own-tokenizer"
+    INFERENCE_ENGINE = "build-your-own-inference-engine"
 
 
 class Status(Enum):
