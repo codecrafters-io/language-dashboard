@@ -251,18 +251,18 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ### [Java](https://app.codecrafters.io/tracks/java)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:--------------------|:-----------------|:---------------|:------------------------|
-| Redis: ⚠️           | v27.0            | 2026-09-15     | v25.0                   |
-| Interpreter: ⚠️     | v27.0            | 2026-09-15     | v25.0                   |
-| Git: ⚠️             | v27.0            | 2026-09-15     | v25.0                   |
-| Sqlite: ⚠️          | v27.0            | 2026-09-15     | v25.0                   |
-| DNS server: ⚠️      | v27.0            | 2026-09-15     | v25.0                   |
-| HTTP server: ⚠️     | v27.0            | 2026-09-15     | v25.0                   |
-| Bittorrent: ⚠️      | v27.0            | 2026-09-15     | v25.0                   |
-| Grep: ⚠️            | v27.0            | 2026-09-15     | v25.0                   |
-| Shell: ⚠️           | v27.0            | 2026-09-15     | v26.0                   |
-| Kafka: ⚠️           | v27.0            | 2026-09-15     | v25.0                   |
-| Claude Code: ⚠️     | v27.0            | 2026-09-15     | v25.0                   |
-| Tokenizer: ⚠️       | v27.0            | 2026-09-15     | v25.0                   |
+| Redis: ❗            | v27.0            | 2026-09-15     | v25.0                   |
+| Interpreter: ❗      | v27.0            | 2026-09-15     | v25.0                   |
+| Git: ❗              | v27.0            | 2026-09-15     | v25.0                   |
+| Sqlite: ❗           | v27.0            | 2026-09-15     | v25.0                   |
+| DNS server: ❗       | v27.0            | 2026-09-15     | v25.0                   |
+| HTTP server: ❗      | v27.0            | 2026-09-15     | v25.0                   |
+| Bittorrent: ❗       | v27.0            | 2026-09-15     | v25.0                   |
+| Grep: ❗             | v27.0            | 2026-09-15     | v25.0                   |
+| Shell: ❗            | v27.0            | 2026-09-15     | v26.0                   |
+| Kafka: ❗            | v27.0            | 2026-09-15     | v25.0                   |
+| Claude Code: ❗      | v27.0            | 2026-09-15     | v25.0                   |
+| Tokenizer: ❗        | v27.0            | 2026-09-15     | v25.0                   |
 | Firewall: ❌         | v27.0            | 2026-09-15     | -                       |
 | Inference Engine: ❌ | v27.0            | 2026-09-15     | -                       |
 
@@ -287,20 +287,20 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ### [Nim](https://app.codecrafters.io/tracks/nim)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:--------------------|:-----------------|:---------------|:------------------------|
-| Redis: ❌            | v2.4             | 2026-11-12     | -                       |
-| Interpreter: ❌      | v2.4             | 2026-11-12     | -                       |
-| Git: ❌              | v2.4             | 2026-11-12     | -                       |
-| Sqlite: ❌           | v2.4             | 2026-11-12     | -                       |
-| DNS server: ❌       | v2.4             | 2026-11-12     | -                       |
-| HTTP server: ❌      | v2.4             | 2026-11-12     | -                       |
-| Bittorrent: ❌       | v2.4             | 2026-11-12     | -                       |
-| Grep: ❌             | v2.4             | 2026-11-12     | -                       |
-| Shell: ❌            | v2.4             | 2026-11-12     | -                       |
-| Kafka: ❌            | v2.4             | 2026-11-12     | -                       |
-| Claude Code: ❌      | v2.4             | 2026-11-12     | -                       |
-| Firewall: ❌         | v2.4             | 2026-11-12     | -                       |
-| Tokenizer: ❌        | v2.4             | 2026-11-12     | -                       |
-| Inference Engine: ❌ | v2.4             | 2026-11-12     | -                       |
+| Redis: ❌            | v2.4             | 2026-12-13     | -                       |
+| Interpreter: ❌      | v2.4             | 2026-12-13     | -                       |
+| Git: ❌              | v2.4             | 2026-12-13     | -                       |
+| Sqlite: ❌           | v2.4             | 2026-12-13     | -                       |
+| DNS server: ❌       | v2.4             | 2026-12-13     | -                       |
+| HTTP server: ❌      | v2.4             | 2026-12-13     | -                       |
+| Bittorrent: ❌       | v2.4             | 2026-12-13     | -                       |
+| Grep: ❌             | v2.4             | 2026-12-13     | -                       |
+| Shell: ❌            | v2.4             | 2026-12-13     | -                       |
+| Kafka: ❌            | v2.4             | 2026-12-13     | -                       |
+| Claude Code: ❌      | v2.4             | 2026-12-13     | -                       |
+| Firewall: ❌         | v2.4             | 2026-12-13     | -                       |
+| Tokenizer: ❌        | v2.4             | 2026-12-13     | -                       |
+| Inference Engine: ❌ | v2.4             | 2026-12-13     | -                       |
 
 ### [Javascript](https://app.codecrafters.io/tracks/nodejs)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:01:39+00:00",
+  "generated_at": "2026-12-15T00:42:19+00:00",
   "languages": {
     "ada": {
       "latest": "2.1",
@@ -59,7 +59,7 @@
     },
     "nim": {
       "latest": "2.4",
-      "released_at": "2026-11-12"
+      "released_at": "2026-12-13"
     },
     "nodejs": {
       "latest": "26.0",
@@ -165,7 +165,7 @@
       "current": "25.0",
       "latest": "27.0",
       "released_at": "2026-09-15",
-      "status": "BEHIND"
+      "status": "OUTDATED"
     },
     {
       "course": "build-your-own-bittorrent",
@@ -269,7 +269,7 @@
       "current": "25.0",
       "latest": "27.0",
       "released_at": "2026-09-15",
-      "status": "BEHIND"
+      "status": "OUTDATED"
     },
     {
       "course": "build-your-own-claude-code",
@@ -357,7 +357,7 @@
       "current": "25.0",
       "latest": "27.0",
       "released_at": "2026-09-15",
-      "status": "BEHIND"
+      "status": "OUTDATED"
     },
     {
       "course": "build-your-own-dns-server",
@@ -501,7 +501,7 @@
       "current": "25.0",
       "latest": "27.0",
       "released_at": "2026-09-15",
-      "status": "BEHIND"
+      "status": "OUTDATED"
     },
     {
       "course": "build-your-own-git",
@@ -629,7 +629,7 @@
       "current": "25.0",
       "latest": "27.0",
       "released_at": "2026-09-15",
-      "status": "BEHIND"
+      "status": "OUTDATED"
     },
     {
       "course": "build-your-own-grep",
@@ -781,7 +781,7 @@
       "current": "25.0",
       "latest": "27.0",
       "released_at": "2026-09-15",
-      "status": "BEHIND"
+      "status": "OUTDATED"
     },
     {
       "course": "build-your-own-http-server",
@@ -965,7 +965,7 @@
       "current": "25.0",
       "latest": "27.0",
       "released_at": "2026-09-15",
-      "status": "BEHIND"
+      "status": "OUTDATED"
     },
     {
       "course": "build-your-own-interpreter",
@@ -1117,7 +1117,7 @@
       "current": "25.0",
       "latest": "27.0",
       "released_at": "2026-09-15",
-      "status": "BEHIND"
+      "status": "OUTDATED"
     },
     {
       "course": "build-your-own-kafka",
@@ -1261,7 +1261,7 @@
       "current": "25.0",
       "latest": "27.0",
       "released_at": "2026-09-15",
-      "status": "BEHIND"
+      "status": "OUTDATED"
     },
     {
       "course": "build-your-own-redis",
@@ -1437,7 +1437,7 @@
       "current": "26.0",
       "latest": "27.0",
       "released_at": "2026-09-15",
-      "status": "BEHIND"
+      "status": "OUTDATED"
     },
     {
       "course": "build-your-own-shell",
@@ -1589,7 +1589,7 @@
       "current": "25.0",
       "latest": "27.0",
       "released_at": "2026-09-15",
-      "status": "BEHIND"
+      "status": "OUTDATED"
     },
     {
       "course": "build-your-own-sqlite",
@@ -1685,7 +1685,7 @@
       "current": "25.0",
       "latest": "27.0",
       "released_at": "2026-09-15",
-      "status": "BEHIND"
+      "status": "OUTDATED"
     },
     {
       "course": "build-your-own-tokenizer",
