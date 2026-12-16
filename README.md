@@ -161,20 +161,20 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ### [Dart](https://app.codecrafters.io/tracks/dart)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:--------------------|:-----------------|:---------------|:------------------------|
-| Redis: ✅            | v3.14            | 2026-12-08     | v3.11                   |
-| HTTP server: ✅      | v3.14            | 2026-12-08     | v3.4                    |
-| Shell: ✅            | v3.14            | 2026-12-08     | v3.11                   |
-| Interpreter: ❌      | v3.14            | 2026-12-08     | -                       |
-| Git: ❌              | v3.14            | 2026-12-08     | -                       |
-| Sqlite: ❌           | v3.14            | 2026-12-08     | -                       |
-| DNS server: ❌       | v3.14            | 2026-12-08     | -                       |
-| Bittorrent: ❌       | v3.14            | 2026-12-08     | -                       |
-| Grep: ❌             | v3.14            | 2026-12-08     | -                       |
-| Kafka: ❌            | v3.14            | 2026-12-08     | -                       |
-| Claude Code: ❌      | v3.14            | 2026-12-08     | -                       |
-| Firewall: ❌         | v3.14            | 2026-12-08     | -                       |
-| Tokenizer: ❌        | v3.14            | 2026-12-08     | -                       |
-| Inference Engine: ❌ | v3.14            | 2026-12-08     | -                       |
+| Redis: ✅            | v3.14            | 2026-12-15     | v3.11                   |
+| HTTP server: ✅      | v3.14            | 2026-12-15     | v3.4                    |
+| Shell: ✅            | v3.14            | 2026-12-15     | v3.11                   |
+| Interpreter: ❌      | v3.14            | 2026-12-15     | -                       |
+| Git: ❌              | v3.14            | 2026-12-15     | -                       |
+| Sqlite: ❌           | v3.14            | 2026-12-15     | -                       |
+| DNS server: ❌       | v3.14            | 2026-12-15     | -                       |
+| Bittorrent: ❌       | v3.14            | 2026-12-15     | -                       |
+| Grep: ❌             | v3.14            | 2026-12-15     | -                       |
+| Kafka: ❌            | v3.14            | 2026-12-15     | -                       |
+| Claude Code: ❌      | v3.14            | 2026-12-15     | -                       |
+| Firewall: ❌         | v3.14            | 2026-12-15     | -                       |
+| Tokenizer: ❌        | v3.14            | 2026-12-15     | -                       |
+| Inference Engine: ❌ | v3.14            | 2026-12-15     | -                       |
 
 ### [C#](https://app.codecrafters.io/tracks/dotnet)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
@@ -341,11 +341,11 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ### [Odin](https://app.codecrafters.io/tracks/odin)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:--------------------|:-----------------|:---------------|:------------------------|
-| Redis: ✅            | v2026.12         | 2026-12-01     | v2026.4                 |
-| Interpreter: ✅      | v2026.12         | 2026-12-01     | v2026.4                 |
-| HTTP server: ✅      | v2026.12         | 2026-12-01     | v2026.4                 |
-| Grep: ✅             | v2026.12         | 2026-12-01     | v2026.4                 |
-| Shell: ✅            | v2026.12         | 2026-12-01     | v2026.4                 |
+| Redis: ⚠️           | v2026.12         | 2026-12-01     | v2026.4                 |
+| Interpreter: ⚠️     | v2026.12         | 2026-12-01     | v2026.4                 |
+| HTTP server: ⚠️     | v2026.12         | 2026-12-01     | v2026.4                 |
+| Grep: ⚠️            | v2026.12         | 2026-12-01     | v2026.4                 |
+| Shell: ⚠️           | v2026.12         | 2026-12-01     | v2026.4                 |
 | Git: ❌              | v2026.12         | 2026-12-01     | -                       |
 | Sqlite: ❌           | v2026.12         | 2026-12-01     | -                       |
 | DNS server: ❌       | v2026.12         | 2026-12-01     | -                       |
