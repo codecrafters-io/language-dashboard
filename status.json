@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:35:29+00:00",
+  "generated_at": "2026-12-17T00:32:14+00:00",
   "languages": {
     "ada": {
       "latest": "2.1",
@@ -95,7 +95,7 @@
     },
     "swift": {
       "latest": "6.4",
-      "released_at": "2026-11-20"
+      "released_at": "2026-12-16"
     },
     "zig": {
       "latest": "0.17",
@@ -173,7 +173,7 @@
       "current": "2.3",
       "latest": "2.5",
       "released_at": "2026-12-02",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-bittorrent",
@@ -365,7 +365,7 @@
       "current": "2.3",
       "latest": "2.5",
       "released_at": "2026-12-02",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-dns-server",
@@ -509,7 +509,7 @@
       "current": "2.3",
       "latest": "2.5",
       "released_at": "2026-12-02",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-git",
@@ -637,7 +637,7 @@
       "current": "2.3",
       "latest": "2.5",
       "released_at": "2026-12-02",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-grep",
@@ -789,7 +789,7 @@
       "current": "2.3",
       "latest": "2.5",
       "released_at": "2026-12-02",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-http-server",
@@ -973,7 +973,7 @@
       "current": "2.3",
       "latest": "2.5",
       "released_at": "2026-12-02",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-interpreter",
@@ -1044,8 +1044,8 @@
       "buildpack": "swift",
       "current": "6.0",
       "latest": "6.4",
-      "released_at": "2026-11-20",
-      "status": "BEHIND"
+      "released_at": "2026-12-16",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-interpreter",
@@ -1125,7 +1125,7 @@
       "current": "2.3",
       "latest": "2.5",
       "released_at": "2026-12-02",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-kafka",
@@ -1269,7 +1269,7 @@
       "current": "2.3",
       "latest": "2.5",
       "released_at": "2026-12-02",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-redis",
@@ -1340,8 +1340,8 @@
       "buildpack": "swift",
       "current": "6.3",
       "latest": "6.4",
-      "released_at": "2026-11-20",
-      "status": "BEHIND"
+      "released_at": "2026-12-16",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-redis",
@@ -1445,7 +1445,7 @@
       "current": "2.3",
       "latest": "2.5",
       "released_at": "2026-12-02",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-shell",
@@ -1597,7 +1597,7 @@
       "current": "2.3",
       "latest": "2.5",
       "released_at": "2026-12-02",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-sqlite",
@@ -1644,8 +1644,8 @@
       "buildpack": "swift",
       "current": "5.7",
       "latest": "6.4",
-      "released_at": "2026-11-20",
-      "status": "BEHIND"
+      "released_at": "2026-12-16",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-sqlite",
