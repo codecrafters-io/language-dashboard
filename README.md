@@ -431,20 +431,20 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ### [Typescript](https://app.codecrafters.io/tracks/bun)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:--------------------|:-----------------|:---------------|:------------------------|
-| Redis: ⚠️           | v1.4             | 2026-11-19     | v1.3                    |
-| Interpreter: ⚠️     | v1.4             | 2026-11-19     | v1.3                    |
-| Git: ⚠️             | v1.4             | 2026-11-19     | v1.3                    |
-| Sqlite: ⚠️          | v1.4             | 2026-11-19     | v1.3                    |
-| DNS server: ⚠️      | v1.4             | 2026-11-19     | v1.3                    |
-| HTTP server: ⚠️     | v1.4             | 2026-11-19     | v1.3                    |
-| Bittorrent: ⚠️      | v1.4             | 2026-11-19     | v1.3                    |
-| Grep: ⚠️            | v1.4             | 2026-11-19     | v1.3                    |
-| Shell: ⚠️           | v1.4             | 2026-11-19     | v1.3                    |
-| Kafka: ⚠️           | v1.4             | 2026-11-19     | v1.3                    |
-| Claude Code: ⚠️     | v1.4             | 2026-11-19     | v1.3                    |
-| Tokenizer: ⚠️       | v1.4             | 2026-11-19     | v1.3                    |
-| Firewall: ❌         | v1.4             | 2026-11-19     | -                       |
-| Inference Engine: ❌ | v1.4             | 2026-11-19     | -                       |
+| Redis: ✅            | v1.5             | 2026-12-18     | v1.3                    |
+| Interpreter: ✅      | v1.5             | 2026-12-18     | v1.3                    |
+| Git: ✅              | v1.5             | 2026-12-18     | v1.3                    |
+| Sqlite: ✅           | v1.5             | 2026-12-18     | v1.3                    |
+| DNS server: ✅       | v1.5             | 2026-12-18     | v1.3                    |
+| HTTP server: ✅      | v1.5             | 2026-12-18     | v1.3                    |
+| Bittorrent: ✅       | v1.5             | 2026-12-18     | v1.3                    |
+| Grep: ✅             | v1.5             | 2026-12-18     | v1.3                    |
+| Shell: ✅            | v1.5             | 2026-12-18     | v1.3                    |
+| Kafka: ✅            | v1.5             | 2026-12-18     | v1.3                    |
+| Claude Code: ✅      | v1.5             | 2026-12-18     | v1.3                    |
+| Tokenizer: ✅        | v1.5             | 2026-12-18     | v1.3                    |
+| Firewall: ❌         | v1.5             | 2026-12-18     | -                       |
+| Inference Engine: ❌ | v1.5             | 2026-12-18     | -                       |
 
 ### [Zig](https://app.codecrafters.io/tracks/zig)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |

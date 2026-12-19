@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T00:32:14+00:00",
+  "generated_at": "2026-12-19T00:31:25+00:00",
   "languages": {
     "ada": {
       "latest": "2.1",
       "released_at": "2026-05-29"
     },
     "bun": {
-      "latest": "1.4",
-      "released_at": "2026-11-19"
+      "latest": "1.5",
+      "released_at": "2026-12-18"
     },
     "c": {
       "latest": "23.0",
@@ -107,9 +107,9 @@
       "course": "build-your-own-bittorrent",
       "buildpack": "bun",
       "current": "1.3",
-      "latest": "1.4",
-      "released_at": "2026-11-19",
-      "status": "BEHIND"
+      "latest": "1.5",
+      "released_at": "2026-12-18",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-bittorrent",
@@ -227,9 +227,9 @@
       "course": "build-your-own-claude-code",
       "buildpack": "bun",
       "current": "1.3",
-      "latest": "1.4",
-      "released_at": "2026-11-19",
-      "status": "BEHIND"
+      "latest": "1.5",
+      "released_at": "2026-12-18",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-claude-code",
@@ -307,9 +307,9 @@
       "course": "build-your-own-dns-server",
       "buildpack": "bun",
       "current": "1.3",
-      "latest": "1.4",
-      "released_at": "2026-11-19",
-      "status": "BEHIND"
+      "latest": "1.5",
+      "released_at": "2026-12-18",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-dns-server",
@@ -435,9 +435,9 @@
       "course": "build-your-own-git",
       "buildpack": "bun",
       "current": "1.3",
-      "latest": "1.4",
-      "released_at": "2026-11-19",
-      "status": "BEHIND"
+      "latest": "1.5",
+      "released_at": "2026-12-18",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-git",
@@ -571,9 +571,9 @@
       "course": "build-your-own-grep",
       "buildpack": "bun",
       "current": "1.3",
-      "latest": "1.4",
-      "released_at": "2026-11-19",
-      "status": "BEHIND"
+      "latest": "1.5",
+      "released_at": "2026-12-18",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-grep",
@@ -699,9 +699,9 @@
       "course": "build-your-own-http-server",
       "buildpack": "bun",
       "current": "1.3",
-      "latest": "1.4",
-      "released_at": "2026-11-19",
-      "status": "BEHIND"
+      "latest": "1.5",
+      "released_at": "2026-12-18",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-http-server",
@@ -891,9 +891,9 @@
       "course": "build-your-own-interpreter",
       "buildpack": "bun",
       "current": "1.3",
-      "latest": "1.4",
-      "released_at": "2026-11-19",
-      "status": "BEHIND"
+      "latest": "1.5",
+      "released_at": "2026-12-18",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-interpreter",
@@ -1059,9 +1059,9 @@
       "course": "build-your-own-kafka",
       "buildpack": "bun",
       "current": "1.3",
-      "latest": "1.4",
-      "released_at": "2026-11-19",
-      "status": "BEHIND"
+      "latest": "1.5",
+      "released_at": "2026-12-18",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-kafka",
@@ -1171,9 +1171,9 @@
       "course": "build-your-own-redis",
       "buildpack": "bun",
       "current": "1.3",
-      "latest": "1.4",
-      "released_at": "2026-11-19",
-      "status": "BEHIND"
+      "latest": "1.5",
+      "released_at": "2026-12-18",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-redis",
@@ -1363,9 +1363,9 @@
       "course": "build-your-own-shell",
       "buildpack": "bun",
       "current": "1.3",
-      "latest": "1.4",
-      "released_at": "2026-11-19",
-      "status": "BEHIND"
+      "latest": "1.5",
+      "released_at": "2026-12-18",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-shell",
@@ -1523,9 +1523,9 @@
       "course": "build-your-own-sqlite",
       "buildpack": "bun",
       "current": "1.3",
-      "latest": "1.4",
-      "released_at": "2026-11-19",
-      "status": "BEHIND"
+      "latest": "1.5",
+      "released_at": "2026-12-18",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-sqlite",
@@ -1659,9 +1659,9 @@
       "course": "build-your-own-tokenizer",
       "buildpack": "bun",
       "current": "1.3",
-      "latest": "1.4",
-      "released_at": "2026-11-19",
-      "status": "BEHIND"
+      "latest": "1.5",
+      "released_at": "2026-12-18",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-tokenizer",
