@@ -10,6 +10,7 @@ from src.utils import Language, LanguageRelease, parse_datetime_string
 
 GITHUB_RELEASE_REPOS = {
     "ada": "alire-project/alire",
+    "blood": "anomalyco/blood",
     "bun": "oven-sh/bun",
     "crystal": "crystal-lang/crystal",
     "gleam": "gleam-lang/gleam",
