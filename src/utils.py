@@ -42,6 +42,7 @@ class Language(Enum):
     go = "Go"
     python = "Python"
     ada = "Ada"
+    blood = "Blood"
     c = "C"
     clojure = "Clojure"
     cpp = "C++"
