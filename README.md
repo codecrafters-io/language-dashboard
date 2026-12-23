@@ -86,6 +86,24 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 | Tokenizer: ❌        | v2.1             | 2026-05-29     | -                       |
 | Inference Engine: ❌ | v2.1             | 2026-05-29     | -                       |
 
+### [Blood](https://app.codecrafters.io/tracks/blood)
+| Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
+|:--------------------|:-----------------|:---------------|:------------------------|
+| Redis: ✅            | v0.0             | 2026-12-22     | v0.0                    |
+| Interpreter: ❌      | v0.0             | 2026-12-22     | -                       |
+| Git: ❌              | v0.0             | 2026-12-22     | -                       |
+| Sqlite: ❌           | v0.0             | 2026-12-22     | -                       |
+| DNS server: ❌       | v0.0             | 2026-12-22     | -                       |
+| HTTP server: ❌      | v0.0             | 2026-12-22     | -                       |
+| Bittorrent: ❌       | v0.0             | 2026-12-22     | -                       |
+| Grep: ❌             | v0.0             | 2026-12-22     | -                       |
+| Shell: ❌            | v0.0             | 2026-12-22     | -                       |
+| Kafka: ❌            | v0.0             | 2026-12-22     | -                       |
+| Claude Code: ❌      | v0.0             | 2026-12-22     | -                       |
+| Firewall: ❌         | v0.0             | 2026-12-22     | -                       |
+| Tokenizer: ❌        | v0.0             | 2026-12-22     | -                       |
+| Inference Engine: ❌ | v0.0             | 2026-12-22     | -                       |
+
 ### [C](https://app.codecrafters.io/tracks/c)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:--------------------|:-----------------|:---------------|:------------------------|

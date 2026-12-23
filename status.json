@@ -1,9 +1,13 @@
 {
-  "generated_at": "2026-12-23T00:32:52+00:00",
+  "generated_at": "2026-12-23T14:43:20+00:00",
   "languages": {
     "ada": {
       "latest": "2.1",
       "released_at": "2026-05-29"
+    },
+    "blood": {
+      "latest": "0.0",
+      "released_at": "2026-12-22"
     },
     "bun": {
       "latest": "1.5",
@@ -1165,6 +1169,14 @@
       "current": "0.17",
       "latest": "0.17",
       "released_at": "2026-11-02",
+      "status": "UP_TO_DATE"
+    },
+    {
+      "course": "build-your-own-redis",
+      "buildpack": "blood",
+      "current": "0.0",
+      "latest": "0.0",
+      "released_at": "2026-12-22",
       "status": "UP_TO_DATE"
     },
     {
