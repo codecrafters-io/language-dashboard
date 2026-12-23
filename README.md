@@ -161,20 +161,20 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ### [Dart](https://app.codecrafters.io/tracks/dart)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:--------------------|:-----------------|:---------------|:------------------------|
-| Redis: ✅            | v3.14            | 2026-12-15     | v3.11                   |
-| HTTP server: ✅      | v3.14            | 2026-12-15     | v3.4                    |
-| Shell: ✅            | v3.14            | 2026-12-15     | v3.11                   |
-| Interpreter: ❌      | v3.14            | 2026-12-15     | -                       |
-| Git: ❌              | v3.14            | 2026-12-15     | -                       |
-| Sqlite: ❌           | v3.14            | 2026-12-15     | -                       |
-| DNS server: ❌       | v3.14            | 2026-12-15     | -                       |
-| Bittorrent: ❌       | v3.14            | 2026-12-15     | -                       |
-| Grep: ❌             | v3.14            | 2026-12-15     | -                       |
-| Kafka: ❌            | v3.14            | 2026-12-15     | -                       |
-| Claude Code: ❌      | v3.14            | 2026-12-15     | -                       |
-| Firewall: ❌         | v3.14            | 2026-12-15     | -                       |
-| Tokenizer: ❌        | v3.14            | 2026-12-15     | -                       |
-| Inference Engine: ❌ | v3.14            | 2026-12-15     | -                       |
+| Redis: ✅            | v3.14            | 2026-12-22     | v3.11                   |
+| HTTP server: ✅      | v3.14            | 2026-12-22     | v3.4                    |
+| Shell: ✅            | v3.14            | 2026-12-22     | v3.11                   |
+| Interpreter: ❌      | v3.14            | 2026-12-22     | -                       |
+| Git: ❌              | v3.14            | 2026-12-22     | -                       |
+| Sqlite: ❌           | v3.14            | 2026-12-22     | -                       |
+| DNS server: ❌       | v3.14            | 2026-12-22     | -                       |
+| Bittorrent: ❌       | v3.14            | 2026-12-22     | -                       |
+| Grep: ❌             | v3.14            | 2026-12-22     | -                       |
+| Kafka: ❌            | v3.14            | 2026-12-22     | -                       |
+| Claude Code: ❌      | v3.14            | 2026-12-22     | -                       |
+| Firewall: ❌         | v3.14            | 2026-12-22     | -                       |
+| Tokenizer: ❌        | v3.14            | 2026-12-22     | -                       |
+| Inference Engine: ❌ | v3.14            | 2026-12-22     | -                       |
 
 ### [C#](https://app.codecrafters.io/tracks/dotnet)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
