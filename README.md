@@ -89,20 +89,20 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ### [Blood](https://app.codecrafters.io/tracks/blood)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:--------------------|:-----------------|:---------------|:------------------------|
-| Redis: ✅            | v0.0             | 2026-12-22     | v0.0                    |
-| Interpreter: ❌      | v0.0             | 2026-12-22     | -                       |
-| Git: ❌              | v0.0             | 2026-12-22     | -                       |
-| Sqlite: ❌           | v0.0             | 2026-12-22     | -                       |
-| DNS server: ❌       | v0.0             | 2026-12-22     | -                       |
-| HTTP server: ❌      | v0.0             | 2026-12-22     | -                       |
-| Bittorrent: ❌       | v0.0             | 2026-12-22     | -                       |
-| Grep: ❌             | v0.0             | 2026-12-22     | -                       |
-| Shell: ❌            | v0.0             | 2026-12-22     | -                       |
-| Kafka: ❌            | v0.0             | 2026-12-22     | -                       |
-| Claude Code: ❌      | v0.0             | 2026-12-22     | -                       |
-| Firewall: ❌         | v0.0             | 2026-12-22     | -                       |
-| Tokenizer: ❌        | v0.0             | 2026-12-22     | -                       |
-| Inference Engine: ❌ | v0.0             | 2026-12-22     | -                       |
+| Redis: ✅            | v0.0             | 2026-12-23     | v0.0                    |
+| Interpreter: ❌      | v0.0             | 2026-12-23     | -                       |
+| Git: ❌              | v0.0             | 2026-12-23     | -                       |
+| Sqlite: ❌           | v0.0             | 2026-12-23     | -                       |
+| DNS server: ❌       | v0.0             | 2026-12-23     | -                       |
+| HTTP server: ❌      | v0.0             | 2026-12-23     | -                       |
+| Bittorrent: ❌       | v0.0             | 2026-12-23     | -                       |
+| Grep: ❌             | v0.0             | 2026-12-23     | -                       |
+| Shell: ❌            | v0.0             | 2026-12-23     | -                       |
+| Kafka: ❌            | v0.0             | 2026-12-23     | -                       |
+| Claude Code: ❌      | v0.0             | 2026-12-23     | -                       |
+| Firewall: ❌         | v0.0             | 2026-12-23     | -                       |
+| Tokenizer: ❌        | v0.0             | 2026-12-23     | -                       |
+| Inference Engine: ❌ | v0.0             | 2026-12-23     | -                       |
 
 ### [C](https://app.codecrafters.io/tracks/c)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
