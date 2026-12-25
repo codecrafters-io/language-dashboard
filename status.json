@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:33:05+00:00",
+  "generated_at": "2026-12-25T00:33:35+00:00",
   "languages": {
     "ada": {
       "latest": "2.1",
@@ -7,7 +7,7 @@
     },
     "blood": {
       "latest": "0.0",
-      "released_at": "2026-12-23"
+      "released_at": "2026-12-24"
     },
     "bun": {
       "latest": "1.5",
@@ -74,8 +74,8 @@
       "released_at": "2026-10-23"
     },
     "odin": {
-      "latest": "2026.12",
-      "released_at": "2026-12-01"
+      "latest": "2026.4",
+      "released_at": "2026-04-03"
     },
     "php": {
       "latest": "8.6",
@@ -655,9 +655,9 @@
       "course": "build-your-own-grep",
       "buildpack": "odin",
       "current": "2026.4",
-      "latest": "2026.12",
-      "released_at": "2026-12-01",
-      "status": "BEHIND"
+      "latest": "2026.4",
+      "released_at": "2026-04-03",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-grep",
@@ -815,9 +815,9 @@
       "course": "build-your-own-http-server",
       "buildpack": "odin",
       "current": "2026.4",
-      "latest": "2026.12",
-      "released_at": "2026-12-01",
-      "status": "BEHIND"
+      "latest": "2026.4",
+      "released_at": "2026-04-03",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-http-server",
@@ -999,9 +999,9 @@
       "course": "build-your-own-interpreter",
       "buildpack": "odin",
       "current": "2026.4",
-      "latest": "2026.12",
-      "released_at": "2026-12-01",
-      "status": "BEHIND"
+      "latest": "2026.4",
+      "released_at": "2026-04-03",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-interpreter",
@@ -1176,7 +1176,7 @@
       "buildpack": "blood",
       "current": "0.0",
       "latest": "0.0",
-      "released_at": "2026-12-23",
+      "released_at": "2026-12-24",
       "status": "UP_TO_DATE"
     },
     {
@@ -1303,9 +1303,9 @@
       "course": "build-your-own-redis",
       "buildpack": "odin",
       "current": "2026.4",
-      "latest": "2026.12",
-      "released_at": "2026-12-01",
-      "status": "BEHIND"
+      "latest": "2026.4",
+      "released_at": "2026-04-03",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-redis",
@@ -1479,9 +1479,9 @@
       "course": "build-your-own-shell",
       "buildpack": "odin",
       "current": "2026.4",
-      "latest": "2026.12",
-      "released_at": "2026-12-01",
-      "status": "BEHIND"
+      "latest": "2026.4",
+      "released_at": "2026-04-03",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-shell",
