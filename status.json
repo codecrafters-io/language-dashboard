@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:33:35+00:00",
+  "generated_at": "2026-12-26T00:32:43+00:00",
   "languages": {
     "ada": {
       "latest": "2.1",
@@ -7,7 +7,7 @@
     },
     "blood": {
       "latest": "0.0",
-      "released_at": "2026-12-24"
+      "released_at": "2026-12-25"
     },
     "bun": {
       "latest": "1.5",
@@ -1176,7 +1176,7 @@
       "buildpack": "blood",
       "current": "0.0",
       "latest": "0.0",
-      "released_at": "2026-12-24",
+      "released_at": "2026-12-25",
       "status": "UP_TO_DATE"
     },
     {
