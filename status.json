@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:39:54+00:00",
+  "generated_at": "2026-12-30T00:33:24+00:00",
   "languages": {
     "ada": {
       "latest": "2.1",
@@ -86,8 +86,8 @@
       "released_at": "2026-10-09"
     },
     "ruby": {
-      "latest": "4.0",
-      "released_at": "2025-12-25"
+      "latest": "4.1",
+      "released_at": "2026-12-25"
     },
     "rust": {
       "latest": "1.100",
@@ -199,8 +199,8 @@
       "course": "build-your-own-bittorrent",
       "buildpack": "ruby",
       "current": "4.0",
-      "latest": "4.0",
-      "released_at": "2025-12-25",
+      "latest": "4.1",
+      "released_at": "2026-12-25",
       "status": "UP_TO_DATE"
     },
     {
@@ -399,8 +399,8 @@
       "course": "build-your-own-dns-server",
       "buildpack": "ruby",
       "current": "4.0",
-      "latest": "4.0",
-      "released_at": "2025-12-25",
+      "latest": "4.1",
+      "released_at": "2026-12-25",
       "status": "UP_TO_DATE"
     },
     {
@@ -551,8 +551,8 @@
       "course": "build-your-own-git",
       "buildpack": "ruby",
       "current": "4.0",
-      "latest": "4.0",
-      "released_at": "2025-12-25",
+      "latest": "4.1",
+      "released_at": "2026-12-25",
       "status": "UP_TO_DATE"
     },
     {
@@ -679,8 +679,8 @@
       "course": "build-your-own-grep",
       "buildpack": "ruby",
       "current": "4.0",
-      "latest": "4.0",
-      "released_at": "2025-12-25",
+      "latest": "4.1",
+      "released_at": "2026-12-25",
       "status": "UP_TO_DATE"
     },
     {
@@ -839,8 +839,8 @@
       "course": "build-your-own-http-server",
       "buildpack": "ruby",
       "current": "4.0",
-      "latest": "4.0",
-      "released_at": "2025-12-25",
+      "latest": "4.1",
+      "released_at": "2026-12-25",
       "status": "UP_TO_DATE"
     },
     {
@@ -1023,8 +1023,8 @@
       "course": "build-your-own-interpreter",
       "buildpack": "ruby",
       "current": "4.0",
-      "latest": "4.0",
-      "released_at": "2025-12-25",
+      "latest": "4.1",
+      "released_at": "2026-12-25",
       "status": "UP_TO_DATE"
     },
     {
@@ -1327,8 +1327,8 @@
       "course": "build-your-own-redis",
       "buildpack": "ruby",
       "current": "4.0",
-      "latest": "4.0",
-      "released_at": "2025-12-25",
+      "latest": "4.1",
+      "released_at": "2026-12-25",
       "status": "UP_TO_DATE"
     },
     {
@@ -1503,8 +1503,8 @@
       "course": "build-your-own-shell",
       "buildpack": "ruby",
       "current": "4.0",
-      "latest": "4.0",
-      "released_at": "2025-12-25",
+      "latest": "4.1",
+      "released_at": "2026-12-25",
       "status": "UP_TO_DATE"
     },
     {
@@ -1639,8 +1639,8 @@
       "course": "build-your-own-sqlite",
       "buildpack": "ruby",
       "current": "4.0",
-      "latest": "4.0",
-      "released_at": "2025-12-25",
+      "latest": "4.1",
+      "released_at": "2026-12-25",
       "status": "UP_TO_DATE"
     },
     {
