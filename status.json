@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:33:24+00:00",
+  "generated_at": "2026-12-31T00:32:50+00:00",
   "languages": {
     "ada": {
       "latest": "2.1",
@@ -7,7 +7,7 @@
     },
     "blood": {
       "latest": "0.0",
-      "released_at": "2026-12-28"
+      "released_at": "2026-12-30"
     },
     "bun": {
       "latest": "1.5",
@@ -42,8 +42,8 @@
       "released_at": "2026-06-03"
     },
     "gleam": {
-      "latest": "1.19",
-      "released_at": "2026-10-12"
+      "latest": "1.20",
+      "released_at": "2026-12-30"
     },
     "go": {
       "latest": "1.27",
@@ -479,9 +479,9 @@
       "course": "build-your-own-git",
       "buildpack": "gleam",
       "current": "1.16",
-      "latest": "1.19",
-      "released_at": "2026-10-12",
-      "status": "BEHIND"
+      "latest": "1.20",
+      "released_at": "2026-12-30",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-git",
@@ -607,9 +607,9 @@
       "course": "build-your-own-grep",
       "buildpack": "gleam",
       "current": "1.16",
-      "latest": "1.19",
-      "released_at": "2026-10-12",
-      "status": "BEHIND"
+      "latest": "1.20",
+      "released_at": "2026-12-30",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-grep",
@@ -759,9 +759,9 @@
       "course": "build-your-own-http-server",
       "buildpack": "gleam",
       "current": "1.16",
-      "latest": "1.19",
-      "released_at": "2026-10-12",
-      "status": "BEHIND"
+      "latest": "1.20",
+      "released_at": "2026-12-30",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-http-server",
@@ -943,9 +943,9 @@
       "course": "build-your-own-interpreter",
       "buildpack": "gleam",
       "current": "1.16",
-      "latest": "1.19",
-      "released_at": "2026-10-12",
-      "status": "BEHIND"
+      "latest": "1.20",
+      "released_at": "2026-12-30",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-interpreter",
@@ -1049,7 +1049,7 @@
       "current": "6.0",
       "latest": "6.4",
       "released_at": "2026-12-16",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-interpreter",
@@ -1103,9 +1103,9 @@
       "course": "build-your-own-kafka",
       "buildpack": "gleam",
       "current": "1.16",
-      "latest": "1.19",
-      "released_at": "2026-10-12",
-      "status": "BEHIND"
+      "latest": "1.20",
+      "released_at": "2026-12-30",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-kafka",
@@ -1176,7 +1176,7 @@
       "buildpack": "blood",
       "current": "0.0",
       "latest": "0.0",
-      "released_at": "2026-12-28",
+      "released_at": "2026-12-30",
       "status": "UP_TO_DATE"
     },
     {
@@ -1247,9 +1247,9 @@
       "course": "build-your-own-redis",
       "buildpack": "gleam",
       "current": "1.16",
-      "latest": "1.19",
-      "released_at": "2026-10-12",
-      "status": "BEHIND"
+      "latest": "1.20",
+      "released_at": "2026-12-30",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-redis",
@@ -1353,7 +1353,7 @@
       "current": "6.3",
       "latest": "6.4",
       "released_at": "2026-12-16",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-redis",
@@ -1423,9 +1423,9 @@
       "course": "build-your-own-shell",
       "buildpack": "gleam",
       "current": "1.16",
-      "latest": "1.19",
-      "released_at": "2026-10-12",
-      "status": "BEHIND"
+      "latest": "1.20",
+      "released_at": "2026-12-30",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-shell",
@@ -1583,9 +1583,9 @@
       "course": "build-your-own-sqlite",
       "buildpack": "gleam",
       "current": "1.16",
-      "latest": "1.19",
-      "released_at": "2026-10-12",
-      "status": "BEHIND"
+      "latest": "1.20",
+      "released_at": "2026-12-30",
+      "status": "UP_TO_DATE"
     },
     {
       "course": "build-your-own-sqlite",
@@ -1657,7 +1657,7 @@
       "current": "5.7",
       "latest": "6.4",
       "released_at": "2026-12-16",
-      "status": "UP_TO_DATE"
+      "status": "BEHIND"
     },
     {
       "course": "build-your-own-sqlite",
