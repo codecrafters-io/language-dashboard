@@ -15,22 +15,22 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ## Supported Languages
 
 ### [Rust](https://app.codecrafters.io/tracks/rust)
-| Challenge            | Latest Release   | Release Date   | CodeCrafter's Version   |
-|:---------------------|:-----------------|:---------------|:------------------------|
-| Redis: ⚠️            | v1.100           | 2026-11-12     | v1.96                   |
-| Interpreter: ⚠️      | v1.100           | 2026-11-12     | v1.96                   |
-| Git: ⚠️              | v1.100           | 2026-11-12     | v1.96                   |
-| Sqlite: ⚠️           | v1.100           | 2026-11-12     | v1.96                   |
-| DNS server: ⚠️       | v1.100           | 2026-11-12     | v1.96                   |
-| HTTP server: ⚠️      | v1.100           | 2026-11-12     | v1.96                   |
-| Bittorrent: ⚠️       | v1.100           | 2026-11-12     | v1.96                   |
-| Grep: ⚠️             | v1.100           | 2026-11-12     | v1.96                   |
-| Shell: ⚠️            | v1.100           | 2026-11-12     | v1.96                   |
-| Kafka: ⚠️            | v1.100           | 2026-11-12     | v1.96                   |
-| Claude Code: ⚠️      | v1.100           | 2026-11-12     | v1.98                   |
-| Tokenizer: ⚠️        | v1.100           | 2026-11-12     | v1.96                   |
-| Inference Engine: ⚠️ | v1.100           | 2026-11-12     | v1.96                   |
-| Firewall: ❌          | v1.100           | 2026-11-12     | -                       |
+| Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
+|:--------------------|:-----------------|:---------------|:------------------------|
+| Redis: ✅            | v1.101           | 2026-12-24     | v1.96                   |
+| Interpreter: ✅      | v1.101           | 2026-12-24     | v1.96                   |
+| Git: ✅              | v1.101           | 2026-12-24     | v1.96                   |
+| Sqlite: ✅           | v1.101           | 2026-12-24     | v1.96                   |
+| DNS server: ✅       | v1.101           | 2026-12-24     | v1.96                   |
+| HTTP server: ✅      | v1.101           | 2026-12-24     | v1.96                   |
+| Bittorrent: ✅       | v1.101           | 2026-12-24     | v1.96                   |
+| Grep: ✅             | v1.101           | 2026-12-24     | v1.96                   |
+| Shell: ✅            | v1.101           | 2026-12-24     | v1.96                   |
+| Kafka: ✅            | v1.101           | 2026-12-24     | v1.96                   |
+| Claude Code: ✅      | v1.101           | 2026-12-24     | v1.98                   |
+| Tokenizer: ✅        | v1.101           | 2026-12-24     | v1.96                   |
+| Inference Engine: ✅ | v1.101           | 2026-12-24     | v1.96                   |
+| Firewall: ❌         | v1.101           | 2026-12-24     | -                       |
 
 ### [Go](https://app.codecrafters.io/tracks/go)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
@@ -89,20 +89,20 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ### [Blood](https://app.codecrafters.io/tracks/blood)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:--------------------|:-----------------|:---------------|:------------------------|
-| Redis: ✅            | v0.0             | 2026-12-31     | v0.0                    |
-| Interpreter: ❌      | v0.0             | 2026-12-31     | -                       |
-| Git: ❌              | v0.0             | 2026-12-31     | -                       |
-| Sqlite: ❌           | v0.0             | 2026-12-31     | -                       |
-| DNS server: ❌       | v0.0             | 2026-12-31     | -                       |
-| HTTP server: ❌      | v0.0             | 2026-12-31     | -                       |
-| Bittorrent: ❌       | v0.0             | 2026-12-31     | -                       |
-| Grep: ❌             | v0.0             | 2026-12-31     | -                       |
-| Shell: ❌            | v0.0             | 2026-12-31     | -                       |
-| Kafka: ❌            | v0.0             | 2026-12-31     | -                       |
-| Claude Code: ❌      | v0.0             | 2026-12-31     | -                       |
-| Firewall: ❌         | v0.0             | 2026-12-31     | -                       |
-| Tokenizer: ❌        | v0.0             | 2026-12-31     | -                       |
-| Inference Engine: ❌ | v0.0             | 2026-12-31     | -                       |
+| Redis: ✅            | v0.0             | 2027-01-01     | v0.0                    |
+| Interpreter: ❌      | v0.0             | 2027-01-01     | -                       |
+| Git: ❌              | v0.0             | 2027-01-01     | -                       |
+| Sqlite: ❌           | v0.0             | 2027-01-01     | -                       |
+| DNS server: ❌       | v0.0             | 2027-01-01     | -                       |
+| HTTP server: ❌      | v0.0             | 2027-01-01     | -                       |
+| Bittorrent: ❌       | v0.0             | 2027-01-01     | -                       |
+| Grep: ❌             | v0.0             | 2027-01-01     | -                       |
+| Shell: ❌            | v0.0             | 2027-01-01     | -                       |
+| Kafka: ❌            | v0.0             | 2027-01-01     | -                       |
+| Claude Code: ❌      | v0.0             | 2027-01-01     | -                       |
+| Firewall: ❌         | v0.0             | 2027-01-01     | -                       |
+| Tokenizer: ❌        | v0.0             | 2027-01-01     | -                       |
+| Inference Engine: ❌ | v0.0             | 2027-01-01     | -                       |
 
 ### [C](https://app.codecrafters.io/tracks/c)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
@@ -449,18 +449,18 @@ Checkout codecrafters.io for more information on the challenges and how to get s
 ### [Typescript](https://app.codecrafters.io/tracks/bun)
 | Challenge           | Latest Release   | Release Date   | CodeCrafter's Version   |
 |:--------------------|:-----------------|:---------------|:------------------------|
-| Redis: ✅            | v1.5             | 2026-12-18     | v1.3                    |
-| Interpreter: ✅      | v1.5             | 2026-12-18     | v1.3                    |
-| Git: ✅              | v1.5             | 2026-12-18     | v1.3                    |
-| Sqlite: ✅           | v1.5             | 2026-12-18     | v1.3                    |
-| DNS server: ✅       | v1.5             | 2026-12-18     | v1.3                    |
-| HTTP server: ✅      | v1.5             | 2026-12-18     | v1.3                    |
-| Bittorrent: ✅       | v1.5             | 2026-12-18     | v1.3                    |
-| Grep: ✅             | v1.5             | 2026-12-18     | v1.3                    |
-| Shell: ✅            | v1.5             | 2026-12-18     | v1.3                    |
-| Kafka: ✅            | v1.5             | 2026-12-18     | v1.3                    |
-| Claude Code: ✅      | v1.5             | 2026-12-18     | v1.3                    |
-| Tokenizer: ✅        | v1.5             | 2026-12-18     | v1.3                    |
+| Redis: ⚠️           | v1.5             | 2026-12-18     | v1.3                    |
+| Interpreter: ⚠️     | v1.5             | 2026-12-18     | v1.3                    |
+| Git: ⚠️             | v1.5             | 2026-12-18     | v1.3                    |
+| Sqlite: ⚠️          | v1.5             | 2026-12-18     | v1.3                    |
+| DNS server: ⚠️      | v1.5             | 2026-12-18     | v1.3                    |
+| HTTP server: ⚠️     | v1.5             | 2026-12-18     | v1.3                    |
+| Bittorrent: ⚠️      | v1.5             | 2026-12-18     | v1.3                    |
+| Grep: ⚠️            | v1.5             | 2026-12-18     | v1.3                    |
+| Shell: ⚠️           | v1.5             | 2026-12-18     | v1.3                    |
+| Kafka: ⚠️           | v1.5             | 2026-12-18     | v1.3                    |
+| Claude Code: ⚠️     | v1.5             | 2026-12-18     | v1.3                    |
+| Tokenizer: ⚠️       | v1.5             | 2026-12-18     | v1.3                    |
 | Firewall: ❌         | v1.5             | 2026-12-18     | -                       |
 | Inference Engine: ❌ | v1.5             | 2026-12-18     | -                       |
 
